@@ -1,0 +1,6 @@
+{
+  "name": "NatureGlow Organics",
+  "description": "Natural, organic, and chemical-free Indian skincare crafted in Jaipur with aloe vera, turmeric, rose water, neem, and sandalwood.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
